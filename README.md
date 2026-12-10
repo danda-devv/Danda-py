@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌎 Based in Italy  <br>📚 Learning JavaScript, React Native & building small projects along the way  <br>🔧 Into hardware tinkering, Linux & random experiments  <br>🎨 UI/UX enthusiast passionate about clean and minimalist design  <br>🗨️ Fluent in Italian and speak so-so English  <br>📧 Contact: davide.andaloro.3410@gmail.com <br>🌐 My Websiste: andalorodavide.pages.dev
+🌎 Based in Italy  <br>📚 Learning JavaScript, React Native & building small projects along the way  <br>🔧 Into hardware tinkering, Linux & random experiments  <br>🎨 UI/UX enthusiast passionate about clean and minimalist design  <br>🗨️ Fluent in Italian and speak so-so English  <br>📧 Contact: davide.andaloro.3410@gmail.com <br>🌐 My Websiste: https://andalorodavide.pages.dev
 
 
 ## 🌐 Socials:
